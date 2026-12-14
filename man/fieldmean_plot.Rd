@@ -8,6 +8,7 @@ fieldmean_plot(
   config = NULL,
   variable = NULL,
   accumulate = FALSE,
+  time_resolution = "auto",
   infile = NULL,
   temp_dir = tempdir(),
   out_dir = getwd(),
@@ -44,6 +45,9 @@ to specify all arguments. Each addressed argument has to be formatted according 
 \item{variable}{Name of variable in infile (\code{NULL} or character). If \code{NULL} then the first variable from the infile is taken.}
 
 \item{accumulate}{Whether the input file should be accumulated (logical).}
+
+\item{time_resolution}{Temporal resolution of the input data. Use
+\code{"auto"} (default) to detect the resolution from the input file, or specify \code{"daily"} or \code{"monthly"} explicitly.}
 
 \item{infile}{Path to NetCDF file (\code{NULL} or character). If \code{NULL} then it needs to be specified in the config file.}
 
@@ -110,8 +114,7 @@ object of class \code{ncdf4} (as returned from \code{ncdf4::nc_open}).}
 \description{
 This plotting routine generates a graph showing the evolution of
 the spatial mean of a given variable within the given time range
-and area. The intended application is for daily accumulated data,
-such as sunshine duration.
+and area. Daily and monthly input data are supported.
 Dependent on the output format a PNG or MP4 is created.
 }
 \details{

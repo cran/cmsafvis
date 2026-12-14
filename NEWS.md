@@ -1,5 +1,20 @@
 # Changelog for cmsafvis package
 
+## 1.5.1
+- Replaced a deprecated attribute name in `reset_par()` for compatibility with R 4.7.0.
+
+## 1.5.0
+- Improved `fieldmean_plot()` by adding support for monthly input data, including accumulated 
+monthly fieldmean plots for larger regions such as Europe or Africa, and made the existing 
+daily workflow more robust for non-country regions.
+- Added support for monthly normals (`cm`) with month names in quicklook titles.
+- Added a `slot` argument to `quicklook()` that overrides the YAML setting, with validation of the selected time step.
+- Fixed slot selection when smoothing, plotting without a logo, restoration of user settings, and reuse of data between variables.
+
+## 1.4.0
+- Added optional `ticks` and `tick_labels` parameters to the quicklook 
+configuration to allow explicit control of colorbar tick positions and labels.
+
 ## 1.3.0
 - Added option to change textsize in figures via Toolbox (cmsaf R-package)
 - Adapt quicklook config for anomalies

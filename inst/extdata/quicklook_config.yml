@@ -2975,6 +2975,8 @@
         tri_up: TRUE
         logmin: 0.1
         log_scale: TRUE
+        ticks: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8, 1, 2, 3, 4, 5, 6, 8, 10, 20, 30]
+        tick_labels: ["0.1", "0.2", "0.3", "0.4", "0.5", "0.6", "0.8", "1", "2", "3", "4", "5", "6", "8", "10", "20", "30"]
       SAMPLING_ERROR:
         limits:
           min: 0
@@ -3000,6 +3002,8 @@
         tri_up: TRUE
         logmin: 0.1
         log_scale: TRUE
+        ticks: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8, 1, 2, 3, 4, 5, 6, 8, 10, 20, 30]
+        tick_labels: ["0.1", "0.2", "0.3", "0.4", "0.5", "0.6", "0.8", "1", "2", "3", "4", "5", "6", "8", "10", "20", "30"]
   RSF:
     RSFmm003AVPOS01GL:
       Dataset: CLARA-A3
@@ -3320,14 +3324,26 @@
         logo: black
     SDUma00110001I1MA:
       Dataset: SARAH-3 Anomaly
-      SDU:
+      SDU_anomaly:
         limits:
           min: -118
           max: 118
         legend: TRUE
         colorscale: Blue-Red 3
         logo: black
+        tri_up: TRUE
+        tri_down: TRUE
         var_name: Anomaly of Sunshine Duration
+    SDUcm0011000101MA:
+      Dataset: SARAH-3 Normals (1991-2020)
+      SDU:
+        limits:
+          min: 0
+          max: 400
+        legend: TRUE
+        colorscale: Plasma
+        logo: black
+        var_name: Sunshine Duration
   SID:
     SIDdm4101000101MA:
       Dataset: ICDR Seviri Radiation
@@ -3554,14 +3570,26 @@
         logo: black
     SISma00110001I1MA:
       Dataset: SARAH-3 Anomaly
-      SIS:
+      SIS_anomaly:
         limits:
           min: -74
           max: 74
         legend: TRUE
         colorscale: Blue-Red 3
         logo: black
+        tri_up: TRUE
+        tri_down: TRUE
         var_name: Anomaly of Surface Downwelling Shortwave Radiation
+    SIScm0011000101MA:
+      Dataset: SARAH-3 Normals (1991-2020)
+      SIS:
+        limits:
+          min: 0
+          max: 450
+        legend: TRUE
+        colorscale: Viridis
+        logo: black
+        var_name: Surface Incoming Shortwave Radiation
   SNL:
     SNLmm003AVPOS01GL:
       Dataset: CLARA-A3
